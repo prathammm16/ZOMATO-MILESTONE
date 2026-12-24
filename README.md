@@ -181,3 +181,19 @@ docker run -p 8501:8501 -e GROQ_API_KEY=your_key -v ./data:/app/data zomato-ai
 | 4 | Orchestrator | ✅ |
 | 5 | Streamlit UI | ✅ |
 | 6 | Hardening & delivery | ✅ |
+
+
+## Scope and limitations
+
+- The referenced dataset is predominantly focused on Bangalore; coverage elsewhere may be incomplete.
+- Dataset records are not live availability, current prices, or verified opening hours.
+- LLM-generated rankings and explanations are suggestions, not independently verified facts.
+- The dataset's licence and attribution terms are separate from this repository's code licence. Review the [dataset card](https://huggingface.co/datasets/ManikaSaini/zomato-restaurant-recommendation) before reuse.
+
+## Contributing and security
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for contribution guidance and [SECURITY.md](SECURITY.md) for private vulnerability reporting and secret handling.
+
+## Licence
+
+Original code and documentation in this repository are licensed under the [MIT Licence](LICENSE). This does not relicense the dataset or third-party services.
